@@ -1,0 +1,4 @@
+# Ignore generated logs and exported CSV reports
+logs/
+exports/
+__pycache__/
